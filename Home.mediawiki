@@ -1,0 +1,5 @@
+=Welcome to the swt-canvas wiki=
+
+[[/images/flowfield.gif]]
+
+
