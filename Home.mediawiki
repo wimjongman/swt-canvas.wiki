@@ -1,3 +1,4 @@
+__NOTOC__
 =Welcome to the swt-canvas wiki=
 
 =Examples=
