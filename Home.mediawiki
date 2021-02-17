@@ -6,7 +6,7 @@
 [[/images/flowfield.gif]]
 
 == Solar System ==
-[[/images/solar.gif]]
+[[/images/solarsystem.gif]]
 
 
 == Trigonometry ==
