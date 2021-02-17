@@ -1,5 +1,16 @@
 =Welcome to the swt-canvas wiki=
 
-[[/images/flowfield.gif]]
+=Examples=
+
+== Flowfield ==
+[[file:/images/flowfield.gif]]
+
+== Solar System ==
+[[file:/images/solar.gif]]
+
+
+== Trigonometry ==
+[[file:/images/gonio.gif]]
+
 
 
