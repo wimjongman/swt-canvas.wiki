@@ -3,14 +3,14 @@
 =Examples=
 
 == Flowfield ==
-[[file:/images/flowfield.gif]]
+[[/images/flowfield.gif]]
 
 == Solar System ==
-[[file:/images/solar.gif]]
+[[/images/solar.gif]]
 
 
 == Trigonometry ==
-[[file:/images/gonio.gif]]
+[[/images/gonio.gif]]
 
 
 
