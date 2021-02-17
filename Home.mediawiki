@@ -1,5 +1,6 @@
 __NOTOC__
 =Welcome to the swt-canvas wiki=
+SWT Canvas is a fun programming environment for creating animated graphics ranging from art to games.
 
 =Examples=
 
